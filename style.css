@@ -1,0 +1,155 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body{
+    background: linear-gradient(135deg, #339efc, #0f172a);
+    height: 100vh;
+
+      display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+
+.app{
+    margin: 0 auto;
+    width: 25%;
+    height: 500px;
+    background: rgba(255, 255, 255, 0.95);
+    padding-top: 50px;
+    border-radius: 16px;
+
+}
+
+.interacao{
+    display: flex;
+    justify-content: center;
+}
+
+input{
+    display: flex;
+    height: 40px;
+    border-radius: 4px;
+    border: 1px solid #000000;
+    outline: none;
+    font-size: 15px;
+}
+
+input:hover{
+  transform: translateY(-1px);
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.411);
+}
+
+button{
+    margin-left: 25px;
+    height: 40px;
+    width: 100px;
+    border-radius: 4px;
+    border: 1px solid #000000;
+    background: linear-gradient(135deg, #00f2fe, #4facfe);
+    transition: 0.2s;
+}
+
+button:hover{
+  transform: translateY(-1px);
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.37);
+}
+
+input[type="text"]::placeholder{
+    color: #000000;
+    padding-left: 10px;
+}
+
+
+.app ul{
+    display: flex;
+    justify-content: flex-start;
+    flex-direction: column;
+    margin-top: 30px;
+    padding: 10px;
+    padding-left: 45px;
+    
+}
+
+.app li{
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+
+  padding: 12px;
+  margin-top: 10px;
+
+  background: #f8fafc;
+  border-radius: 8px;
+
+
+  box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+    
+}
+
+.delete-icon{
+    width: 20px;
+    height: 20px;
+    margin-left: 10px;
+    cursor: pointer;
+}
+
+@media (max-width: 600px){
+    body{
+        overflow-x: hidden;
+    }
+    .app{
+        width: 80%;
+    }
+    input{
+        padding: 5px;
+    }
+}
+
+
+@media (max-width: 480px){
+
+
+    input{
+        width: 95%;
+        font-size: 14px;
+    }
+
+
+        .app{
+        width: 80%;
+    }
+}
+
+
+@media (max-width: 375px){
+
+
+    input{
+        width: 45%;
+        font-size: 14px;
+    }
+
+
+        .app{
+        width: 90%;
+    }
+}
+
+
+
+
+
+
+
+
+
+@media (hover: none){
+    input:hover{
+        transform: none;
+    }
+}
